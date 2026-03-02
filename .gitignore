@@ -1,0 +1,7 @@
+# do not track compiled python files
+__pycache__/
+flask-app/*.pyc
+# Virtual environments
+.venv/
+venv/
+env/
